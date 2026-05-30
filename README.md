@@ -31,7 +31,7 @@
 - 어려웠던 점: 브랜치 전환 후 push 시 upstream 설정이 필요한 것을 처음 알았다.
 
 ## PR 실습 기록
-- PR 제목:
-- PR 링크:
-- PR에서 수정한 내용:
-- Merge 여부:
+- PR 제목: feat: 프로필 및 실습 기록 추가
+- PR 링크: https://github.com/sunnn62/git-practice/pull/1
+- PR에서 수정한 내용: CLI 실습 기록 섹션 작성
+- Merge 여부: Merge 완료
